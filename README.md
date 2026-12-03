@@ -42,35 +42,22 @@ Contributions welcome! Open a PR to add/update entries. Keep descriptions factua
 
 ## SaaS/Hosted Platforms
 
+### Sector Overview & Market Dynamics
 
+The global Identity and Access Management (IAM) market is estimated at **$24.3B–$29.7B in 2026** (up from ~$21.1B–$26.8B in 2025), growing at an 11%–17% CAGR driven by zero-trust adoption and cloud migration. The sector is **moderately fragmented**: while hyperscalers and major platforms (such as Microsoft and Okta) anchor the core workforce identity layer, hundreds of specialized vendors compete across niche sub-segments like SaaS access governance, PAM, IGA, and machine/AI-agent identity.
 
-- **[Okta, Microsoft Entra ID, OneLogin](https://www.okta.com/)**  
-
-  Enterprise identity platforms—SSO, MFA, lifecycle workflows, app catalogs, and centralized access policies for workforce and customer use cases.
-
-
-
-- **[JumpCloud, Rippling](https://jumpcloud.com/)**  
-
-  Directory-centric and HRIS-tied access management—devices, identity, and application access in a unified operational layer.
-
-
-
-- **[BetterCloud, Zluri, Torii, Lumos](https://www.bettercloud.com/)**  
-
-  SaaS access governance—discovery of shadow IT, access reviews, and automated control of who has access to cloud applications.
-
-
-
-- **[Dynatrace and other platform-native user management](https://www.dynatrace.com/)**  
-
-  Product- or platform-specific user and role administration often integrated with broader enterprise IAM.
-
-
-
-- **[Other commercial access management platforms](https://www.microsoft.com/en-us/security/business/identity-access/microsoft-entra-id)**  
-
-  Additional CIAM, PAM, and SaaS management solutions for access control at scale.
+| Product | Description | Starting Tier Pricing | Free Tier / Trial Limit | Company Size (Revenue / Valuation) |
+| :--- | :--- | :--- | :--- | :--- |
+| **[Microsoft Entra ID](https://www.microsoft.com/en-us/security/business/identity-access/microsoft-entra-id)** | Enterprise identity platform—SSO, conditional access, identity governance, and risk-based protection integrated with Microsoft 365 & Azure. | **$7/user/month** (Plan 1, standalone); Plan 2 at $10/user/month | **Free Forever Tier:** $0 for basic directory sync, SSO, and tenant-wide MFA (no conditional access); External ID free up to **50,000 MAUs**. | **$60B+/quarter** Microsoft Cloud revenue (Microsoft) |
+| **[Okta](https://www.okta.com/)** | Workforce Identity Cloud—SSO, Adaptive MFA, Universal Directory, and lifecycle workflows. | **$6/user/month** (Starter Tier, billed annually) | **30-day free trial:** Capped at **10 active users**, **1 active admin**, and **5 automated workflows**. | **~$35B** market cap; **$2.92B** FY26 revenue |
+| **[Dynatrace](https://www.dynatrace.com/)** | Platform-native user, role, and full-stack observability/security administration via Dynatrace Platform Subscription (DPS). | **$7/host/month** (Foundation & Discovery); Full-Stack from $58 per 8 GiB host/month | **15-day free trial:** Full platform capabilities and sandbox access; no permanent free tier. | **~$12.5B–$14B** market cap; **$2.02B** FY26 revenue |
+| **[Rippling](https://www.rippling.com/)** | Unified HRIS, IT, and access management—employee lifecycle, device management, and app provisioning. | **$8/employee/month** (core workforce platform, plus ~$35–$40/month base fee) | **No permanent free tier:** Demo-gated; targeted limited-time trials/promos for select IT/device modules upon sales qualification. | **~$11B–$13B+** private valuation |
+| **[JumpCloud](https://jumpcloud.com/)** | Cloud directory platform—device management, SSO, MFA, and unified IT/identity operations. | **$9/user/month** (Device Management, billed annually); SSO from $11/user/month | **30-day free trial:** Full platform capabilities for new sign-ups (legacy 10-user/10-device free tier grandfathered pre-Feb 2024). | **~$2.56B–$2.63B** private valuation; **~$150M–$200M** est. ARR |
+| **[OneLogin](https://www.onelogin.com/)** | Workforce SSO, SmartFactor MFA, and directory integrations (owned by One Identity). | **$3/user/month** (Basic/Essentials tier) | **30-day free trial:** Core SSO/MFA and app catalog testing; advanced adaptive policies require paid tier or custom sandbox. | **~$400M–$600M** est. acquisition value (~$70M pre-acquisition revenue) |
+| **[BetterCloud](https://www.bettercloud.com/)** | SaaS access governance—shadow IT discovery, automated onboarding/offboarding, and SaaS DLP (acquired by CoreStack). | **$1/user/month** (basic monitoring listed); Pro/Enterprise via custom quote | **Free Spend Optimization Basic ($0/mo)** for app visibility; **30-day Enterprise trial** / **21-day File Governance trial** (user/workflow capped). | **~$210M+** peak private valuation; **~$67M** est. ARR |
+| **[Torii](https://www.toriihq.com/)** | SaaS & AI management platform—shadow IT discovery, license optimization, and access workflows (acquired by Freshworks). | **~$2.50–$2.75/user/month** (baseline directory index; custom annual quotes) | **14–30 day PoC trial** upon request: Scoped to a limited number of connected apps and employee data connectors. | **~$200M** Series B valuation; **~$17M–$22M** est. ARR |
+| **[Lumos](https://www.lumos.com/)** | Identity governance for humans, non-human identities (NHIs), and AI agents—AppHQ and automated access reviews. | **Custom quote** (per-employee/month subscription; ~10–15% multi-year discounts) | **No self-serve free trial:** Offers a **free identity assessment** and customized platform demo mapped to your stack. | **~$100M–$250M** est. private valuation; **~$10M–$50M** est. revenue |
+| **[Zluri](https://www.zluri.com/)** | SaaS management and IGA—app discovery, access reviews, and automated provisioning (acquired by Info-Tech). | **Custom quote** (typical minimum commitment **~$50,000/year** for 50–1,000+ employees) | **No public free tier or self-serve trial:** Selective sales-qualified **PoC sandbox** evaluations only. | **~$10M–$15M** est. ARR ($32M total funding) |
 
 
 
