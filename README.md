@@ -1,6 +1,14 @@
-# Awesome-User-Access-Management
+![Awesome User Access Management Banner](assets/banner.svg)
 
-## Top User Access Management Ecosystem
+<p align="left">
+  <a href="https://github.com/ishandutta2007/Awesome-Awesome-Awesome"><img src="https://img.shields.io/badge/Awesome-%E2%9C%94-blueviolet?style=flat-square&logo=github" alt="Awesome"/></a>
+  <a href="https://discord.gg/jc4xtF58Ve"><img src="https://img.shields.io/badge/Discord-5865F2?style=for-the-badge&logo=discord&logoColor=white" alt="Discord" /></a>
+  <a href="https://github.com/ishandutta2007"><img alt="GitHub followers" src="https://img.shields.io/github/followers/ishandutta2007?label=Follow" /></a>
+</p>
+
+# 🔐 Awesome-User-Access-Management
+
+## 🌐 Top User Access Management Ecosystem
 
 
 
@@ -61,178 +69,90 @@ The global Identity and Access Management (IAM) market is estimated at **$24.3B�
 
 
 
-## Open-Source GitHub Projects
+## 🔓 Open-Source GitHub Projects (Sorted by Stars)
 
+- **[Keycloak](https://github.com/keycloak/keycloak)** [![GitHub Stars](https://img.shields.io/github/stars/keycloak/keycloak?style=social&color=white)](https://github.com/keycloak/keycloak/stargazers)  
+  Leading open-source IAM—SSO (OIDC/SAML), user federation, MFA, admin APIs, fine-grained authorization, and lifecycle workflows (Apache-2.0).
 
-
-### Identity Providers & SSO Platforms
-
-
-
-- **[Keycloak](https://github.com/keycloak/keycloak)**  
-
-  Leading open-source IAM—SSO (OIDC/SAML), user federation, MFA, admin APIs, fine-grained authorization, and growing lifecycle workflows (Apache-2.0).
-
-
-
-- **[Authentik](https://github.com/goauthentik/authentik)**  
-
-  Open identity provider—SSO, MFA, flows, and flexible policies with a modern UI and strong self-host story.
-
-
-
-- **[ZITADEL](https://github.com/zitadel/zitadel)**  
-
-  Open identity and access management—multi-tenancy, project-based access, automation APIs, and event-driven design.
-
-
-
-- **[Casdoor](https://github.com/casdoor/casdoor)**  
-
-  Open UI-first identity platform—SSO, user management, organizations, and application access control.
-
-
-
-- **[Ory (Kratos, Hydra, Keto, Polis)](https://github.com/ory)**  
-
-  Open identity stack—account management, OAuth2/OIDC, permissions, and session management for custom access architectures.
-
-
-
-- **[Authelia](https://github.com/authelia/authelia)**  
-
+- **[Authelia](https://github.com/authelia/authelia)** [![GitHub Stars](https://img.shields.io/github/stars/authelia/authelia?style=social&color=white)](https://github.com/authelia/authelia/stargazers)  
   Open authentication and authorization portal—SSO and 2FA for self-hosted services behind reverse proxies.
 
+- **[Authentik](https://github.com/goauthentik/authentik)** [![GitHub Stars](https://img.shields.io/github/stars/goauthentik/authentik?style=social&color=white)](https://github.com/goauthentik/authentik/stargazers)  
+  Open identity provider—SSO, MFA, flows, and flexible policies with a modern UI and strong self-host story.
 
-
-- **[Kanidm](https://github.com/kanidm/kanidm)**  
-
-  Open identity management system written in Rust—modern design focused on security and simplicity.
-
-
-
-### Directory & Centralized User Stores
-
-
-
-- **[FreeIPA](https://github.com/freeipa/freeipa)**  
-
-  Open Linux identity management—centralized users, groups, sudo policies, and host-based access control for on-prem and hybrid fleets.
-
-
-
-- **[OpenLDAP](https://github.com/openldap/openldap)**  
-
-  Classic open directory server—foundation for many custom and commercial access management deployments.
-
-
-
-### Identity Governance & Provisioning
-
-
-
-- **[midPoint (Evolveum)](https://github.com/Evolveum/midpoint)**  
-
-  Open Identity Governance and Administration (IGA)—provisioning, roles, access certification, SoD, and full lifecycle control (Apache-2.0 / EUPL).
-
-
-
-- **[Apache Syncope](https://github.com/apache/syncope)**  
-
-  Open identity management and provisioning—synchronization, workflows, policies, and SCIM support (Apache-2.0).
-
-
-
-### Fine-Grained Authorization
-
-
-
-- **[OpenFGA](https://github.com/openfga/openfga)**  
-
-  Open relationship-based access control inspired by Google Zanzibar—scalable authorization for complex permission models.
-
-
-
-- **[Cerbos](https://github.com/cerbos/cerbos)**  
-
-  Open policy-based authorization—externalize access decisions from application code with a simple policy language.
-
-
-
-- **[Oso](https://github.com/osohq/oso)**  
-
-  Open authorization framework—policy-as-code patterns for application-level access control.
-
-
-
-- **[Casbin](https://github.com/casbin/casbin)**  
-
+- **[Casbin](https://github.com/casbin/casbin)** [![GitHub Stars](https://img.shields.io/github/stars/casbin/casbin?style=social&color=white)](https://github.com/casbin/casbin/stargazers)  
   Open access control library—supports ACL, RBAC, ABAC, and multiple language bindings.
 
+- **[Ory Hydra](https://github.com/ory/hydra)** [![GitHub Stars](https://img.shields.io/github/stars/ory/hydra?style=social&color=white)](https://github.com/ory/hydra/stargazers)  
+  Cloud-native OAuth 2.0 and OpenID Connect server—high-throughput token issuance and consent management.
 
+- **[ZITADEL](https://github.com/zitadel/zitadel)** [![GitHub Stars](https://img.shields.io/github/stars/zitadel/zitadel?style=social&color=white)](https://github.com/zitadel/zitadel/stargazers)  
+  Open identity and access management—multi-tenancy, project-based access, automation APIs, and event-driven design.
 
-### Additional Strong Open-Source Options
+- **[SuperTokens](https://github.com/supertokens/supertokens-core)** [![GitHub Stars](https://img.shields.io/github/stars/supertokens/supertokens-core?style=social&color=white)](https://github.com/supertokens/supertokens-core/stargazers)  
+  Open-source user authentication—session management, passwordless, social login, and MFA.
 
+- **[Casdoor](https://github.com/casdoor/casdoor)** [![GitHub Stars](https://img.shields.io/github/stars/casdoor/casdoor?style=social&color=white)](https://github.com/casdoor/casdoor/stargazers)  
+  UI-first Identity and Access Management (IAM) / Single Sign-On (SSO) platform supporting OAuth 2.0, OIDC, SAML, and CAS.
 
+- **[Logto](https://github.com/logto-io/logto)** [![GitHub Stars](https://img.shields.io/github/stars/logto-io/logto?style=social&color=white)](https://github.com/logto-io/logto/stargazers)  
+  Modern open-source Auth0 alternative—OIDC/OAuth 2.1, multi-tenancy, RBAC, and passwordless sign-in.
 
-- **Full SSO + user admin**: Keycloak or Authentik.
+- **[Ory Kratos](https://github.com/ory/kratos)** [![GitHub Stars](https://img.shields.io/github/stars/ory/kratos?style=social&color=white)](https://github.com/ory/kratos/stargazers)  
+  Cloud-native user management system—registration, login, MFA, and identity schemas without UI lock-in.
 
-- **Multi-tenant product access**: ZITADEL or Casdoor.
+- **[Open Policy Agent (OPA)](https://github.com/open-policy-agent/opa)** [![GitHub Stars](https://img.shields.io/github/stars/open-policy-agent/opa?style=social&color=white)](https://github.com/open-policy-agent/opa/stargazers)  
+  General-purpose policy engine—unified policy-as-code authorization across microservices, Kubernetes, and APIs.
 
-- **Composable cloud-native identity**: Ory stack.
+- **[Dex](https://github.com/dexidp/dex)** [![GitHub Stars](https://img.shields.io/github/stars/dexidp/dex?style=social&color=white)](https://github.com/dexidp/dex/stargazers)  
+  OpenID Connect identity hub—federates authentication to external IdPs (LDAP, SAML, GitHub, Google) for Kubernetes and apps.
 
-- **Linux/domain style directory**: FreeIPA + OpenLDAP.
+- **[Pocket ID](https://github.com/pocket-id/pocket-id)** [![GitHub Stars](https://img.shields.io/github/stars/pocket-id/pocket-id?style=social&color=white)](https://github.com/pocket-id/pocket-id/stargazers)  
+  Simple, lightweight OIDC provider—passwordless passkey-first authentication for self-hosted apps.
 
-- **Enterprise IGA layer**: midPoint on top of any IdP.
+- **[Kanidm](https://github.com/kanidm/kanidm)** [![GitHub Stars](https://img.shields.io/github/stars/kanidm/kanidm?style=social&color=white)](https://github.com/kanidm/kanidm/stargazers)  
+  Open identity management system written in Rust—modern design focused on security and simplicity.
 
-- **App-level fine-grained auth**: OpenFGA, Cerbos, or Casbin.
+- **[Ory Keto](https://github.com/ory/keto)** [![GitHub Stars](https://img.shields.io/github/stars/ory/keto?style=social&color=white)](https://github.com/ory/keto/stargazers)  
+  Open-source Google Zanzibar-inspired permission and authorization server.
 
-- Commercial platforms still lead for massive SaaS app catalogs, HRIS connectors, and turnkey discovery of shadow access.
+- **[FreeIPA](https://github.com/freeipa/freeipa)** [![GitHub Stars](https://img.shields.io/github/stars/freeipa/freeipa?style=social&color=white)](https://github.com/freeipa/freeipa/stargazers)  
+  Open Linux identity management—centralized users, groups, sudo policies, and host-based access control for on-prem and hybrid fleets.
 
+- **[midPoint (Evolveum)](https://github.com/Evolveum/midpoint)** [![GitHub Stars](https://img.shields.io/github/stars/Evolveum/midpoint?style=social&color=white)](https://github.com/Evolveum/midpoint/stargazers)  
+  Open Identity Governance and Administration (IGA)—provisioning, roles, access certification, SoD, and full lifecycle control (Apache-2.0 / EUPL).
 
+- **[Gluu oxAuth](https://github.com/GluuFederation/oxAuth)** [![GitHub Stars](https://img.shields.io/github/stars/GluuFederation/oxAuth?style=social&color=white)](https://github.com/GluuFederation/oxAuth/stargazers)  
+  Open-source OAuth 2.0, OpenID Connect, and UMA authorization server.
 
-**Frameworks for building custom systems**:  
-
-**Keycloak** or **Authentik** as the IdP; **midPoint** for governance and provisioning; **OpenFGA**/**Cerbos** for application authorization; **FreeIPA**/LDAP for traditional directory needs; SCIM connectors to push access into SaaS.  
-
-Fully open user access management is production-ready for organizations that need control, auditability, and independence from vendor lock-in.
-
-
-
-## How to Contribute
-
-
+## 🤝 How to Contribute
 
 1. Fork the repo.
-
 2. Add/edit entries in `README.md` (follow existing format).
-
 3. Include: name, link, 1–2 sentence description, and whether it's SaaS/hosted or open-source.
-
 4. Submit PR with a short explanation.
 
+⭐ Star the repo if you find it useful!
 
-
-Star the repo if you find it useful!
-
-
-
-## Disclaimer
-
-
+## ⚠️ Disclaimer
 
 - This is a **community-curated** list — not exhaustive and not an endorsement.
-
 - Access management systems are high-impact security controls—misconfiguration can lock users out or leave excessive permissions. Enforce least privilege, MFA, logging, and regular access reviews. Self-hosted identity stores require hardened deployment and backup practices.
-
 - Open-source tools offer full control and transparency. SaaS platforms shift operational burden, connector maintenance, and scale to the vendor. Neither replaces clear ownership of who can grant access and documented joiner/mover/leaver processes.
 
+## ⭐ Star History
 
+[![Star History Chart](https://www.star-history.com/svg?repos=ishandutta2007/Awesome-User-Access-Management&type=date&legend=top-left)](https://www.star-history.com/#ishandutta2007/Awesome-User-Access-Management&type=date&legend=top-left)
+
+## 💖 Support
+
+Thank you for visiting **Awesome-User-Access-Management**! 🙏 If you find this curated list helpful, please consider:
+- ⭐ **Starring** the repository
+- 🍴 **Forking** and contributing new tools
+- 📢 **Sharing** it with your team and community
+- ☕ **[Buy me a coffee / Sponsor on GitHub](https://github.com/sponsors/ishandutta2007)**
 
 ---
 
-
-
 **Made for identity engineers, IT admins, and security teams who need reliable, auditable user access control.**  
-
 Let's expand open user access management while recognizing the connector breadth and operational polish of leading commercial IAM and SaaS governance platforms.

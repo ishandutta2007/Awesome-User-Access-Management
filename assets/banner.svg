@@ -1,0 +1,103 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 300" width="100%" height="300" role="img" aria-label="Awesome User Access Management Banner">
+  <defs>
+    <linearGradient id="bgGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#0b1021"/>
+      <stop offset="50%" stop-color="#141e38"/>
+      <stop offset="100%" stop-color="#0f172a"/>
+    </linearGradient>
+    <linearGradient id="accentGrad" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#38bdf8"/>
+      <stop offset="50%" stop-color="#818cf8"/>
+      <stop offset="100%" stop-color="#c084fc"/>
+    </linearGradient>
+    <radialGradient id="glowLeft" cx="20%" cy="50%" r="45%">
+      <stop offset="0%" stop-color="#38bdf8" stop-opacity="0.18"/>
+      <stop offset="100%" stop-color="#38bdf8" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="glowRight" cx="85%" cy="40%" r="40%">
+      <stop offset="0%" stop-color="#a855f7" stop-opacity="0.16"/>
+      <stop offset="100%" stop-color="#a855f7" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+
+  <!-- Background -->
+  <rect width="1200" height="300" rx="16" fill="url(#bgGrad)"/>
+  <rect width="1200" height="300" rx="16" fill="url(#glowLeft)"/>
+  <rect width="1200" height="300" rx="16" fill="url(#glowRight)"/>
+
+  <!-- Subtle animated grid / flow lines in background -->
+  <g stroke="#334155" stroke-width="1" opacity="0.35">
+    <line x1="0" y1="75" x2="1200" y2="75"/>
+    <line x1="0" y1="150" x2="1200" y2="150"/>
+    <line x1="0" y1="225" x2="1200" y2="225"/>
+    <line x1="240" y1="0" x2="240" y2="300"/>
+    <line x1="480" y1="0" x2="480" y2="300"/>
+    <line x1="720" y1="0" x2="720" y2="300"/>
+    <line x1="960" y1="0" x2="960" y2="300"/>
+  </g>
+
+  <!-- Animated access-control flow particles -->
+  <g fill="#38bdf8" opacity="0.65">
+    <circle cx="0" cy="75" r="3">
+      <animate attributeName="cx" from="0" to="1200" dur="9s" repeatCount="indefinite"/>
+    </circle>
+    <circle cx="400" cy="225" r="3" fill="#c084fc">
+      <animate attributeName="cx" from="1200" to="0" dur="11s" repeatCount="indefinite"/>
+    </circle>
+  </g>
+
+  <!-- Animated floating status pills on the right (kept away from title/subtitle) -->
+  <g transform="translate(860, 58)">
+    <rect x="0" y="0" width="260" height="38" rx="19" fill="#1e293b" stroke="#38bdf8" stroke-opacity="0.45" stroke-width="1.2">
+      <animate attributeName="y" values="0;-5;0" dur="4s" repeatCount="indefinite"/>
+    </rect>
+    <circle cx="24" cy="19" r="5" fill="#22c55e">
+      <animate attributeName="cy" values="19;14;19" dur="4s" repeatCount="indefinite"/>
+      <animate attributeName="opacity" values="1;0.4;1" dur="2s" repeatCount="indefinite"/>
+    </circle>
+    <text x="42" y="24" fill="#e2e8f0" font-family="Segoe UI, Inter, Arial, sans-serif" font-size="14" font-weight="600">
+      SSO &amp; MFA Verified
+      <animate attributeName="y" values="24;19;24" dur="4s" repeatCount="indefinite"/>
+    </text>
+  </g>
+
+  <g transform="translate(890, 126)">
+    <rect x="0" y="0" width="240" height="38" rx="19" fill="#1e293b" stroke="#818cf8" stroke-opacity="0.45" stroke-width="1.2">
+      <animate attributeName="y" values="0;5;0" dur="5s" repeatCount="indefinite"/>
+    </rect>
+    <circle cx="24" cy="19" r="5" fill="#38bdf8">
+      <animate attributeName="cy" values="19;24;19" dur="5s" repeatCount="indefinite"/>
+    </circle>
+    <text x="42" y="24" fill="#e2e8f0" font-family="Segoe UI, Inter, Arial, sans-serif" font-size="14" font-weight="600">
+      Zero-Trust Policies
+      <animate attributeName="y" values="24;29;24" dur="5s" repeatCount="indefinite"/>
+    </text>
+  </g>
+
+  <g transform="translate(845, 194)">
+    <rect x="0" y="0" width="275" height="38" rx="19" fill="#1e293b" stroke="#c084fc" stroke-opacity="0.45" stroke-width="1.2">
+      <animate attributeName="y" values="0;-4;0" dur="4.5s" repeatCount="indefinite"/>
+    </rect>
+    <circle cx="24" cy="19" r="5" fill="#c084fc">
+      <animate attributeName="cy" values="19;15;19" dur="4.5s" repeatCount="indefinite"/>
+    </circle>
+    <text x="42" y="24" fill="#e2e8f0" font-family="Segoe UI, Inter, Arial, sans-serif" font-size="14" font-weight="600">
+      IGA &amp; SaaS Governance
+      <animate attributeName="y" values="24;20;24" dur="4.5s" repeatCount="indefinite"/>
+    </text>
+  </g>
+
+  <!-- Foreground Title & Subtitle (drawn last so nothing ever overlaps them) -->
+  <g>
+    <rect x="64" y="64" width="120" height="6" rx="3" fill="url(#accentGrad)"/>
+    <text x="64" y="128" fill="#f8fafc" font-family="Segoe UI, Inter, Arial, sans-serif" font-size="42" font-weight="800" letter-spacing="-0.5">
+      Awesome User Access
+    </text>
+    <text x="64" y="178" fill="url(#accentGrad)" font-family="Segoe UI, Inter, Arial, sans-serif" font-size="42" font-weight="800" letter-spacing="-0.5">
+      Management
+    </text>
+    <text x="64" y="222" fill="#cbd5e1" font-family="Segoe UI, Inter, Arial, sans-serif" font-size="18" font-weight="400">
+      Curated SaaS Platforms &amp; Open-Source IAM, SSO, Directory &amp; Governance
+    </text>
+  </g>
+</svg>
