@@ -71,58 +71,58 @@ The global Identity and Access Management (IAM) market is estimated at **$24.3B�
 
 ## 🔓 Open-Source GitHub Projects (Sorted by Stars)
 
-- **[Keycloak](https://github.com/keycloak/keycloak)** [![GitHub Stars](https://img.shields.io/github/stars/keycloak/keycloak?style=social&color=white)](https://github.com/keycloak/keycloak/stargazers)  
+- **[Keycloak](https://github.com/keycloak/keycloak)** [![GitHub_Stars](https://img.shields.io/github/stars/keycloak/keycloak?style=social&color=white)](https://github.com/keycloak/keycloak/stargazers)  
   Leading open-source IAM—SSO (OIDC/SAML), user federation, MFA, admin APIs, fine-grained authorization, and lifecycle workflows (Apache-2.0).
 
-- **[Authelia](https://github.com/authelia/authelia)** [![GitHub Stars](https://img.shields.io/github/stars/authelia/authelia?style=social&color=white)](https://github.com/authelia/authelia/stargazers)  
+- **[Authelia](https://github.com/authelia/authelia)** [![GitHub_Stars](https://img.shields.io/github/stars/authelia/authelia?style=social&color=white)](https://github.com/authelia/authelia/stargazers)  
   Open authentication and authorization portal—SSO and 2FA for self-hosted services behind reverse proxies.
 
-- **[Authentik](https://github.com/goauthentik/authentik)** [![GitHub Stars](https://img.shields.io/github/stars/goauthentik/authentik?style=social&color=white)](https://github.com/goauthentik/authentik/stargazers)  
+- **[Authentik](https://github.com/goauthentik/authentik)** [![GitHub_Stars](https://img.shields.io/github/stars/goauthentik/authentik?style=social&color=white)](https://github.com/goauthentik/authentik/stargazers)  
   Open identity provider—SSO, MFA, flows, and flexible policies with a modern UI and strong self-host story.
 
-- **[Casbin](https://github.com/casbin/casbin)** [![GitHub Stars](https://img.shields.io/github/stars/casbin/casbin?style=social&color=white)](https://github.com/casbin/casbin/stargazers)  
+- **[Casbin](https://github.com/casbin/casbin)** [![GitHub_Stars](https://img.shields.io/github/stars/casbin/casbin?style=social&color=white)](https://github.com/casbin/casbin/stargazers)  
   Open access control library—supports ACL, RBAC, ABAC, and multiple language bindings.
 
-- **[Ory Hydra](https://github.com/ory/hydra)** [![GitHub Stars](https://img.shields.io/github/stars/ory/hydra?style=social&color=white)](https://github.com/ory/hydra/stargazers)  
+- **[Ory Hydra](https://github.com/ory/hydra)** [![GitHub_Stars](https://img.shields.io/github/stars/ory/hydra?style=social&color=white)](https://github.com/ory/hydra/stargazers)  
   Cloud-native OAuth 2.0 and OpenID Connect server—high-throughput token issuance and consent management.
 
-- **[ZITADEL](https://github.com/zitadel/zitadel)** [![GitHub Stars](https://img.shields.io/github/stars/zitadel/zitadel?style=social&color=white)](https://github.com/zitadel/zitadel/stargazers)  
+- **[ZITADEL](https://github.com/zitadel/zitadel)** [![GitHub_Stars](https://img.shields.io/github/stars/zitadel/zitadel?style=social&color=white)](https://github.com/zitadel/zitadel/stargazers)  
   Open identity and access management—multi-tenancy, project-based access, automation APIs, and event-driven design.
 
-- **[SuperTokens](https://github.com/supertokens/supertokens-core)** [![GitHub Stars](https://img.shields.io/github/stars/supertokens/supertokens-core?style=social&color=white)](https://github.com/supertokens/supertokens-core/stargazers)  
+- **[SuperTokens](https://github.com/supertokens/supertokens-core)** [![GitHub_Stars](https://img.shields.io/github/stars/supertokens/supertokens-core?style=social&color=white)](https://github.com/supertokens/supertokens-core/stargazers)  
   Open-source user authentication—session management, passwordless, social login, and MFA.
 
-- **[Casdoor](https://github.com/casdoor/casdoor)** [![GitHub Stars](https://img.shields.io/github/stars/casdoor/casdoor?style=social&color=white)](https://github.com/casdoor/casdoor/stargazers)  
+- **[Casdoor](https://github.com/casdoor/casdoor)** [![GitHub_Stars](https://img.shields.io/github/stars/casdoor/casdoor?style=social&color=white)](https://github.com/casdoor/casdoor/stargazers)  
   UI-first Identity and Access Management (IAM) / Single Sign-On (SSO) platform supporting OAuth 2.0, OIDC, SAML, and CAS.
 
-- **[Logto](https://github.com/logto-io/logto)** [![GitHub Stars](https://img.shields.io/github/stars/logto-io/logto?style=social&color=white)](https://github.com/logto-io/logto/stargazers)  
+- **[Logto](https://github.com/logto-io/logto)** [![GitHub_Stars](https://img.shields.io/github/stars/logto-io/logto?style=social&color=white)](https://github.com/logto-io/logto/stargazers)  
   Modern open-source Auth0 alternative—OIDC/OAuth 2.1, multi-tenancy, RBAC, and passwordless sign-in.
 
-- **[Ory Kratos](https://github.com/ory/kratos)** [![GitHub Stars](https://img.shields.io/github/stars/ory/kratos?style=social&color=white)](https://github.com/ory/kratos/stargazers)  
+- **[Ory Kratos](https://github.com/ory/kratos)** [![GitHub_Stars](https://img.shields.io/github/stars/ory/kratos?style=social&color=white)](https://github.com/ory/kratos/stargazers)  
   Cloud-native user management system—registration, login, MFA, and identity schemas without UI lock-in.
 
-- **[Open Policy Agent (OPA)](https://github.com/open-policy-agent/opa)** [![GitHub Stars](https://img.shields.io/github/stars/open-policy-agent/opa?style=social&color=white)](https://github.com/open-policy-agent/opa/stargazers)  
+- **[Open Policy Agent (OPA)](https://github.com/open-policy-agent/opa)** [![GitHub_Stars](https://img.shields.io/github/stars/open-policy-agent/opa?style=social&color=white)](https://github.com/open-policy-agent/opa/stargazers)  
   General-purpose policy engine—unified policy-as-code authorization across microservices, Kubernetes, and APIs.
 
-- **[Dex](https://github.com/dexidp/dex)** [![GitHub Stars](https://img.shields.io/github/stars/dexidp/dex?style=social&color=white)](https://github.com/dexidp/dex/stargazers)  
+- **[Dex](https://github.com/dexidp/dex)** [![GitHub_Stars](https://img.shields.io/github/stars/dexidp/dex?style=social&color=white)](https://github.com/dexidp/dex/stargazers)  
   OpenID Connect identity hub—federates authentication to external IdPs (LDAP, SAML, GitHub, Google) for Kubernetes and apps.
 
-- **[Pocket ID](https://github.com/pocket-id/pocket-id)** [![GitHub Stars](https://img.shields.io/github/stars/pocket-id/pocket-id?style=social&color=white)](https://github.com/pocket-id/pocket-id/stargazers)  
+- **[Pocket ID](https://github.com/pocket-id/pocket-id)** [![GitHub_Stars](https://img.shields.io/github/stars/pocket-id/pocket-id?style=social&color=white)](https://github.com/pocket-id/pocket-id/stargazers)  
   Simple, lightweight OIDC provider—passwordless passkey-first authentication for self-hosted apps.
 
-- **[Kanidm](https://github.com/kanidm/kanidm)** [![GitHub Stars](https://img.shields.io/github/stars/kanidm/kanidm?style=social&color=white)](https://github.com/kanidm/kanidm/stargazers)  
+- **[Kanidm](https://github.com/kanidm/kanidm)** [![GitHub_Stars](https://img.shields.io/github/stars/kanidm/kanidm?style=social&color=white)](https://github.com/kanidm/kanidm/stargazers)  
   Open identity management system written in Rust—modern design focused on security and simplicity.
 
-- **[Ory Keto](https://github.com/ory/keto)** [![GitHub Stars](https://img.shields.io/github/stars/ory/keto?style=social&color=white)](https://github.com/ory/keto/stargazers)  
+- **[Ory Keto](https://github.com/ory/keto)** [![GitHub_Stars](https://img.shields.io/github/stars/ory/keto?style=social&color=white)](https://github.com/ory/keto/stargazers)  
   Open-source Google Zanzibar-inspired permission and authorization server.
 
-- **[FreeIPA](https://github.com/freeipa/freeipa)** [![GitHub Stars](https://img.shields.io/github/stars/freeipa/freeipa?style=social&color=white)](https://github.com/freeipa/freeipa/stargazers)  
+- **[FreeIPA](https://github.com/freeipa/freeipa)** [![GitHub_Stars](https://img.shields.io/github/stars/freeipa/freeipa?style=social&color=white)](https://github.com/freeipa/freeipa/stargazers)  
   Open Linux identity management—centralized users, groups, sudo policies, and host-based access control for on-prem and hybrid fleets.
 
-- **[midPoint (Evolveum)](https://github.com/Evolveum/midpoint)** [![GitHub Stars](https://img.shields.io/github/stars/Evolveum/midpoint?style=social&color=white)](https://github.com/Evolveum/midpoint/stargazers)  
+- **[midPoint (Evolveum)](https://github.com/Evolveum/midpoint)** [![GitHub_Stars](https://img.shields.io/github/stars/Evolveum/midpoint?style=social&color=white)](https://github.com/Evolveum/midpoint/stargazers)  
   Open Identity Governance and Administration (IGA)—provisioning, roles, access certification, SoD, and full lifecycle control (Apache-2.0 / EUPL).
 
-- **[Gluu oxAuth](https://github.com/GluuFederation/oxAuth)** [![GitHub Stars](https://img.shields.io/github/stars/GluuFederation/oxAuth?style=social&color=white)](https://github.com/GluuFederation/oxAuth/stargazers)  
+- **[Gluu oxAuth](https://github.com/GluuFederation/oxAuth)** [![GitHub_Stars](https://img.shields.io/github/stars/GluuFederation/oxAuth?style=social&color=white)](https://github.com/GluuFederation/oxAuth/stargazers)  
   Open-source OAuth 2.0, OpenID Connect, and UMA authorization server.
 
 ## 🤝 How to Contribute
